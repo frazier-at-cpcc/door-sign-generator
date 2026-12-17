@@ -19,9 +19,9 @@ There is no build step and no dependency to install.
 
 ## Change the defaults
 
-The page opens blank, apart from the college website and phone number in the footer. Three blocks near the bottom of `index.html` hold its built-in content:
+The page opens with the personal fields blank. The Spring 2027 calendar and the college website and phone number are already filled in. Three blocks near the bottom of `index.html` hold this built-in content:
 
-- `BLANK` is the starting state, including the footer defaults.
+- `BLANK` is the starting state: the term, its calendar and the footer defaults.
 - `EXAMPLE` is the finished sign that the Load the example button fills in.
 - `CALENDARS` holds the term dates behind the "Load Spring 2027 calendar" button. Add a new term by copying the Spring 2027 list and updating the button label and the `load-cal` line to match.
 

@@ -424,11 +424,13 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     collegePhone: '704-330-2722'
   };
 
+  // The starting state: personal fields empty, the current term's calendar and the college footer filled in.
   var BLANK = {
     division: '', name: '', role: '', programs: '', email: '', office: '', phone: '',
-    term: '', hours: [{ days: '', time: '' }], hoursNote: '',
+    term: 'Spring 2027', hours: [{ days: '', time: '' }], hoursNote: '',
     bookingUrl: '', qrCaption: 'Make an appointment', qrHint: 'Scan to book a time',
-    classes: [], datesTitle: 'Important dates', dates: [],
+    classes: [], datesTitle: 'Important dates',
+    dates: CALENDARS['Spring 2027'].map(function (d) { return { date: d[0], label: d[1] }; }),
     website: 'cpcc.edu', collegePhone: '704-330-2722'
   };
 
@@ -712,7 +714,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     }
     wrap.classList.toggle('is-hidden', !groups.length);
     $('empty-note').classList.toggle('is-hidden',
-      !!(txt(state.name) || txt(state.role) || slots.length || groups.length || dates.length || qr.firstChild));
+      !!(txt(state.name) || txt(state.role) || slots.length || groups.length || qr.firstChild));
 
     // Footer band
     var foot = $('s-foot'); clear(foot);
