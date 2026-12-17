@@ -4,7 +4,7 @@ A single-page tool that builds a print-ready Central Piedmont office door sign: 
 
 ## Publish on GitHub Pages
 
-1. Create a repository and add `index.html` at the top level.
+1. Create a repository and add `index.html` and the `fonts` folder at the top level.
 2. In the repository, open Settings, then Pages. Under "Build and deployment" choose "Deploy from a branch", pick `main` and `/ (root)`, and save.
 3. After a minute the page is live at `https://<your-username>.github.io/<repository-name>/`.
 
@@ -28,10 +28,12 @@ The Spring 2027 dates were taken from the academic calendar published at cpcc.ed
 
 ## Brand notes
 
-The sign follows the Central Piedmont visual brand standards: Franklin Gothic type, full-strength Central Piedmont Gray and Gold, and the accessible pairings (white type on gray, black type on gold, gray type on white). The header and footer are the official flyer letterhead art, used unaltered.
+The sign follows the Central Piedmont brand guidelines: full-strength Central Piedmont Gray and Gold with the accessible pairings (white type on gray, black type on gold, gray type on white), and the print typography rules. Book is used for body copy, Medium for the bold weight, Demi for headlines only, and Baskerville italic for the callout.
 
-The Franklin Gothic URW web fonts are licensed to the college, so they are not stored in this public repository. The page uses the brand fonts when they are installed on the computer, then the Franklin Gothic that ships with Microsoft Office, and switches to Arial when neither is there. To serve the brand fonts from the site, first confirm with Communications and Marketing that web hosting is covered, then add a `fonts` folder next to `index.html` holding `FranklinGothicURW-Boo.woff2`, `FranklinGothicURW-Med.woff2`, `FranklinGothicURW-Dem.woff2` and `FranklinGothicURW-Hea.woff2`. No code change is needed.
+Franklin Gothic URW and ITC New Baskerville are print fonts that the college cannot distribute, so the page serves their open counterparts from the `fonts` folder: Libre Franklin and Libre Baskerville. Both are under the SIL Open Font License, and the license texts are in that folder. Every visitor gets the same type and the same PDF, whatever is installed on their computer.
+
+The header and footer of the sign are the official flyer letterhead art, used unaltered.
 
 ## Credits
 
-QR codes are generated with qrcode-generator by Kazuhiko Arase (MIT license). "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
+Libre Franklin and Libre Baskerville are by Impallari Type and their project authors (SIL Open Font License 1.1). QR codes are generated with qrcode-generator by Kazuhiko Arase (MIT license). "QR Code" is a registered trademark of DENSO WAVE INCORPORATED.
