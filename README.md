@@ -30,7 +30,7 @@ The Spring 2027 dates were taken from the academic calendar published at cpcc.ed
 
 The sign follows the Central Piedmont visual brand standards: Franklin Gothic type, full-strength Central Piedmont Gray and Gold, and the accessible pairings (white type on gray, black type on gold, gray type on white). The header and footer are the official flyer letterhead art, used unaltered.
 
-The Franklin Gothic URW web fonts are licensed to the college, so they are not stored in this public repository. The page uses Franklin Gothic when it is installed on the computer (it ships with Microsoft Office) and Arial otherwise. To serve the brand fonts from the site, first confirm with Communications and Marketing that web hosting is covered, then add a `fonts` folder next to `index.html` holding `FranklinGothicURW-Boo.woff2`, `FranklinGothicURW-Med.woff2`, `FranklinGothicURW-Dem.woff2` and `FranklinGothicURW-Hea.woff2`. No code change is needed.
+The Franklin Gothic URW web fonts are licensed to the college, so they are not stored in this public repository. The page uses the brand fonts when they are installed on the computer, then the Franklin Gothic that ships with Microsoft Office, and switches to Arial when neither is there. To serve the brand fonts from the site, first confirm with Communications and Marketing that web hosting is covered, then add a `fonts` folder next to `index.html` holding `FranklinGothicURW-Boo.woff2`, `FranklinGothicURW-Med.woff2`, `FranklinGothicURW-Dem.woff2` and `FranklinGothicURW-Hea.woff2`. No code change is needed.
 
 ## Credits
 
