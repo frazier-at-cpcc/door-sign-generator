@@ -12,16 +12,17 @@ There is no build step and no dependency to install.
 
 ## Make a sign
 
-1. Fill in the six steps on the left. The preview on the right updates as you type.
+1. Fill in the six steps on the left. The preview on the right updates as you type. Load the example, at the bottom of the form, shows a finished sign.
 2. For classes, open "Paste your section list from MyCollege", paste the rows copied from your faculty section list, and choose Import classes. Section, title, session dates, meeting time and room are read. Enrollment counts and census dates are ignored. Every row can be edited afterward.
 3. Paste a booking link in Step 3. A link copied out of Outlook mail arrives wrapped by Safe Links; the page removes the wrapper so the QR code points straight at the booking page.
 4. Choose Save as PDF. In the print window pick "Save as PDF" as the destination, Letter paper, margins None, and leave headers and footers off.
 
 ## Change the defaults
 
-Everything the page opens with lives in two blocks near the bottom of `index.html`:
+The page opens blank, apart from the college website and phone number in the footer. Three blocks near the bottom of `index.html` hold its built-in content:
 
-- `EXAMPLE` holds the sample sign (name, hours, classes, booking link, footer).
+- `BLANK` is the starting state, including the footer defaults.
+- `EXAMPLE` is the finished sign that the Load the example button fills in.
 - `CALENDARS` holds the term dates behind the "Load Spring 2027 calendar" button. Add a new term by copying the Spring 2027 list and updating the button label and the `load-cal` line to match.
 
 The Spring 2027 dates were taken from the academic calendar published at cpcc.edu on December 17, 2026. Withdrawal deadlines are not on that public calendar, so they are not in the list.

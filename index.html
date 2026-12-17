@@ -317,6 +317,7 @@ details.import .in{padding:0 var(--space-4) var(--space-4);display:grid;gap:var(
       <span class="label">Preview, US Letter</span>
       <span class="hint warn is-hidden" id="fit-note" role="status"></span>
     </div>
+    <p class="hint is-hidden no-print" id="empty-note" style="margin-bottom:var(--space-3)">The preview fills in as you type. Choose Load the example at the bottom of the form to see a finished sign.</p>
     <p class="hint is-hidden no-print" id="font-note" style="margin-bottom:var(--space-3)">The page fonts did not load, so the sign is shown in Arial. Reload the page before you save a PDF.</p>
     <div class="preview-frame" id="frame">
       <div class="sign-scale" id="scale">
@@ -394,7 +395,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     ]
   };
 
-  // The example the page opens with. Edit this block to change the default.
+  // The page opens blank. This is what the "Load the example" button fills in.
   var EXAMPLE = {
     division: 'Technology Division',
     name: 'Frazier A. Smith, Ed.D.',
@@ -444,8 +445,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
         if (!Array.isArray(base.dates)) base.dates = [];
         return base;
       }
-    } catch (e) { /* storage unavailable or unreadable: start from the example */ }
-    return clone(EXAMPLE);
+    } catch (e) { /* storage unavailable or unreadable: start blank */ }
+    return clone(BLANK);
   }
   var saveTimer = null;
   function save() {
@@ -686,6 +687,7 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
     }
     qr.classList.toggle('is-hidden', !qr.firstChild);
     hours.style.gridTemplateColumns = qr.firstChild ? '' : 'minmax(0,1fr)';
+    hours.classList.toggle('is-hidden', !(slots.length || txt(state.hoursNote) || contact.firstChild || qr.firstChild));
 
     // Classes
     var wrap = $('s-classes'); clear(wrap);
@@ -709,6 +711,8 @@ var qrcode=function(){var t=function(t,r){var e=t,n=g[r],o=null,i=0,a=null,u=[],
       });
     }
     wrap.classList.toggle('is-hidden', !groups.length);
+    $('empty-note').classList.toggle('is-hidden',
+      !!(txt(state.name) || txt(state.role) || slots.length || groups.length || dates.length || qr.firstChild));
 
     // Footer band
     var foot = $('s-foot'); clear(foot);
